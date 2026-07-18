@@ -1,6 +1,6 @@
 # Ultrasonic Distance Sensor System
 
-*Built in 1st year, 2nd semester*
+*Built in 1st year, 2nd semester-*
 *A team project — built collaboratively with my project team*
 
 An Arduino-based distance measuring system using an ultrasonic sensor, with real-time 
